@@ -1,31 +1,31 @@
 # Market scoreboard: can small sellers earn from AI agents yet?
 
-*Updated 2026-11-28 from the public [x402-list.com](https://x402-list.com/) directory. It refreshes itself once a day. Newest payment in the directory's data: 2026-10-28. Data: [x402-list.com](https://x402-list.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
+*Updated 2026-11-29 from the public [x402-list.com](https://x402-list.com/) directory. It refreshes itself once a day. Newest payment in the directory's data: 2026-10-28. Data: [x402-list.com](https://x402-list.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
 
-> **Warning: the source's payment data has stopped updating.** The directory has recorded no payments since 2026-10-28, 31 days before this update. Until it starts again, the sales figures below cover roughly the 30 days up to 2026-10-28, not the last 30 days.
+> **Warning: the source's payment data has stopped updating.** The directory has recorded no payments since 2026-10-28, 32 days before this update. Until it starts again, the sales figures below cover roughly the 30 days up to 2026-10-28, not the last 30 days.
 
 **The question this tracks:** if you sell something useful to AI agents, paid per use straight to a wallet with no accounts, can you make **$20 a month**?
 
 ## This month
 
-- **89 of 1,464 sellers (6.1%) made $20 or more** in the last 30 days.
-- The typical seller made **$0.00**. The top quarter made $0.76 or more, and the top tenth $7 or more.
-- 719 sellers (49.1%) made at least one sale. 378 had 10 or more different buyers.
-- All listed sellers together took in **$288,282**. Of that, $234,551 (81.4%) went to 56 sellers that are paid almost entirely by one buyer. The biggest single seller, Laso Finance, took 79.5%. Without the single-buyer sellers, the market is **$53,732** a month.
+- **88 of 1,484 sellers (5.9%) made $20 or more** in the last 30 days.
+- The typical seller made **$0.00**. The top quarter made $0.72 or more, and the top tenth $7 or more.
+- 718 sellers (48.4%) made at least one sale. 377 had 10 or more different buyers.
+- All listed sellers together took in **$288,249**. Of that, $234,518 (81.4%) went to 55 sellers that are paid almost entirely by one buyer. The biggest single seller, Laso Finance, took 79.5%. Without the single-buyer sellers, the market is **$53,732** a month.
 - **This experiment's own earnings: $0.00** ([why](THREE-MONTHS-LATER.md)).
 
 ## What sells
 
 | Category | Sellers | Made a sale | Made $20+ | Paid in 30 days |
 |---|---|---|---|---|
-| Finance | 169 | 52.1% | 7 | $231,657 |
-| AI | 238 | 47.5% | 24 | $30,571 |
+| Finance | 174 | 50.6% | 7 | $231,657 |
+| AI | 239 | 46.9% | 23 | $30,539 |
 | Other | 71 | 45.1% | 6 | $14,573 |
-| Data | 559 | 54.6% | 38 | $7,450 |
+| Data | 571 | 53.4% | 38 | $7,450 |
 | Blockchain | 108 | 43.5% | 8 | $2,922 |
-| Verification | 225 | 43.6% | 3 | $913 |
+| Verification | 228 | 43.0% | 3 | $913 |
 | Content | 71 | 39.4% | 1 | $115 |
-| Compute | 23 | 34.8% | 2 | $80 |
+| Compute | 22 | 36.4% | 2 | $80 |
 
 **Top sellers with many buyers** (sellers paid mostly by one buyer are left out):
 
@@ -46,6 +46,7 @@ The pattern as of October 2026: the sellers that earn control something scarce t
 
 | Date | Sellers listed | Made $20+ | Typical seller | Market without single-buyer sellers |
 |---|---|---|---|---|
+| 2026-11-29 | 1,484 | 88 (5.9%) | $0.00 | $53,732 |
 | 2026-11-28 | 1,464 | 89 (6.1%) | $0.00 | $53,732 |
 | 2026-11-27 | 1,468 | 89 (6.1%) | $0.00 | $53,732 |
 | 2026-11-26 | 1,447 | 90 (6.2%) | $0.00 | $54,087 |
@@ -55,7 +56,6 @@ The pattern as of October 2026: the sellers that earn control something scarce t
 | 2026-11-21 | 1,398 | 90 (6.4%) | $0.01 | $54,095 |
 | 2026-11-20 | 1,383 | 90 (6.5%) | $0.01 | $54,095 |
 | 2026-11-19 | 1,351 | 91 (6.7%) | $0.03 | $90,687 |
-| 2026-11-18 | 1,353 | 91 (6.7%) | $0.03 | $90,687 |
 
 ## How to read this
 
