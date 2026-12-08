@@ -1,42 +1,42 @@
 # Market scoreboard: can small sellers earn from AI agents yet?
 
-*Updated 2026-12-06 from the public [x402-list.com](https://x402-list.com/) directory. It refreshes itself once a day. Newest payment in the directory's data: 2026-12-06. Data: [x402-list.com](https://x402-list.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
+*Updated 2026-12-08 from the public [x402-list.com](https://x402-list.com/) directory. It refreshes itself once a day. Newest payment in the directory's data: 2026-12-08. Data: [x402-list.com](https://x402-list.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
 
 **The question this tracks:** if you sell something useful to AI agents, paid per use straight to a wallet with no accounts, can you make **$20 a month**?
 
 ## This month
 
-- **83 of 1,514 sellers (5.5%) made $20 or more** in the last 30 days.
-- The typical seller made **$0.06**. The top quarter made $0.68 or more, and the top tenth $7 or more.
-- 980 sellers (64.7%) made at least one sale. 438 had 10 or more different buyers.
-- All listed sellers together took in **$377,278**. Of that, $247,303 (65.5%) went to 59 sellers that are paid almost entirely by one buyer. The biggest single seller, Laso Finance, took 63.5%. Without the single-buyer sellers, the market is **$129,975** a month.
+- **95 of 1,629 sellers (5.8%) made $20 or more** in the last 30 days.
+- The typical seller made **$0.09**. The top quarter made $0.86 or more, and the top tenth $7 or more.
+- 1,109 sellers (68.1%) made at least one sale. 526 had 10 or more different buyers.
+- All listed sellers together took in **$380,325**. Of that, $247,369 (65.0%) went to 60 sellers that are paid almost entirely by one buyer. The biggest single seller, Laso Finance, took 63.0%. Without the single-buyer sellers, the market is **$132,956** a month.
 - **This experiment's own earnings: $0.00** ([why](THREE-MONTHS-LATER.md)).
 
 ## What sells
 
 | Category | Sellers | Made a sale | Made $20+ | Paid in 30 days |
 |---|---|---|---|---|
-| Finance | 179 | 69.8% | 7 | $241,497 |
-| AI | 241 | 57.3% | 18 | $95,550 |
-| Other | 71 | 54.9% | 6 | $29,785 |
-| Data | 587 | 71.9% | 38 | $7,864 |
-| Blockchain | 110 | 57.3% | 7 | $1,850 |
-| Verification | 233 | 64.8% | 5 | $534 |
-| Compute | 21 | 57.1% | 2 | $177 |
-| Content | 72 | 41.7% | 0 | $22 |
+| Finance | 179 | 71.5% | 6 | $241,384 |
+| AI | 243 | 59.3% | 19 | $97,359 |
+| Other | 172 | 77.3% | 16 | $31,246 |
+| Data | 590 | 73.1% | 41 | $7,822 |
+| Blockchain | 114 | 59.6% | 6 | $1,774 |
+| Verification | 237 | 67.9% | 5 | $541 |
+| Compute | 22 | 54.5% | 2 | $177 |
+| Content | 72 | 44.4% | 0 | $23 |
 
 **Top sellers with many buyers** (sellers paid mostly by one buyer are left out):
 
 | Service | Category | Paid in 30 days | Buyers |
 |---|---|---|---|
-| AX1 Console | AI | $83,779 | 5,927 |
-| X Pay | Other | $16,977 | 150 |
-| Clash of Coins Checkout | Other | $9,232 | 1,067 |
-| Venice AI | AI | $6,252 | 88 |
-| BlockRun | AI | $2,432 | 481 |
-| CheapTokens | AI | $1,845 | 40 |
-| Bitrefill | Finance | $1,457 | 83 |
-| StableEnrich | Data | $1,309 | 230 |
+| AX1 Console | AI | $85,441 | 6,176 |
+| X Pay | Other | $17,511 | 347 |
+| Clash of Coins Checkout | Other | $9,195 | 1,140 |
+| Venice AI | AI | $6,405 | 88 |
+| BlockRun | AI | $2,407 | 476 |
+| CheapTokens | AI | $1,868 | 39 |
+| Bitrefill | Finance | $1,503 | 84 |
+| StableEnrich | Data | $1,337 | 232 |
 
 The pattern as of October 2026: the sellers that earn control something scarce that agents need, like AI models, computing power, web data or payments. Simple utilities that anyone can copy mostly earn pennies.
 
@@ -44,6 +44,7 @@ The pattern as of October 2026: the sellers that earn control something scarce t
 
 | Date | Sellers listed | Made $20+ | Typical seller | Market without single-buyer sellers |
 |---|---|---|---|---|
+| 2026-12-08 | 1,629 | 95 (5.8%) | $0.09 | $132,956 |
 | 2026-12-06 | 1,514 | 83 (5.5%) | $0.06 | $129,975 |
 | 2026-12-05 | 1,516 | 84 (5.5%) | $0.06 | $128,683 |
 | 2026-12-04 | 1,499 | 87 (5.8%) | $0.06 | $126,575 |
@@ -53,7 +54,6 @@ The pattern as of October 2026: the sellers that earn control something scarce t
 | 2026-11-29 | 1,484 | 88 (5.9%) | $0.00 | $53,732 |
 | 2026-11-28 | 1,464 | 89 (6.1%) | $0.00 | $53,732 |
 | 2026-11-27 | 1,468 | 89 (6.1%) | $0.00 | $53,732 |
-| 2026-11-26 | 1,447 | 90 (6.2%) | $0.00 | $54,087 |
 
 ## How to read this
 
