@@ -6,37 +6,37 @@
 
 ## This month
 
-- **92 of 1,821 sellers (5.1%) made $20 or more** in the last 30 days.
-- The typical seller made **$0.10**. The top quarter made $0.70 or more, and the top tenth $6 or more.
-- 1,229 sellers (67.5%) made at least one sale. 601 had 10 or more different buyers.
-- All listed sellers together took in **$347,447**. Of that, $204,618 (58.9%) went to 62 sellers that are paid almost entirely by one buyer. The biggest single seller, Laso Finance, took 56.2%. Without the single-buyer sellers, the market is **$142,829** a month.
+- **91 of 1,835 sellers (5.0%) made $20 or more** in the last 30 days.
+- The typical seller made **$0.10**. The top quarter made $0.69 or more, and the top tenth $5 or more.
+- 1,236 sellers (67.4%) made at least one sale. 604 had 10 or more different buyers.
+- All listed sellers together took in **$351,167**. Of that, $214,306 (61.0%) went to 59 sellers that are paid almost entirely by one buyer. The biggest single seller, Laso Finance, took 58.4%. Without the single-buyer sellers, the market is **$136,861** a month.
 - **This experiment's own earnings: $0.00** ([why](THREE-MONTHS-LATER.md)).
 
 ## What sells
 
 | Category | Sellers | Made a sale | Made $20+ | Paid in 30 days |
 |---|---|---|---|---|
-| Finance | 190 | 70.5% | 4 | $197,220 |
-| AI | 248 | 59.7% | 19 | $104,837 |
-| Other | 262 | 73.3% | 18 | $34,861 |
-| Data | 636 | 72.8% | 39 | $8,113 |
-| Blockchain | 118 | 62.7% | 5 | $1,780 |
-| Verification | 265 | 65.7% | 4 | $488 |
-| Compute | 25 | 52.0% | 3 | $125 |
-| Content | 77 | 40.3% | 0 | $22 |
+| Finance | 192 | 70.8% | 4 | $207,328 |
+| AI | 252 | 59.5% | 19 | $98,552 |
+| Other | 263 | 73.0% | 17 | $34,541 |
+| Data | 641 | 72.7% | 39 | $8,337 |
+| Blockchain | 119 | 63.0% | 5 | $1,773 |
+| Verification | 266 | 65.4% | 4 | $475 |
+| Compute | 25 | 52.0% | 3 | $140 |
+| Content | 77 | 39.0% | 0 | $22 |
 
 **Top sellers with many buyers** (sellers paid mostly by one buyer are left out):
 
 | Service | Category | Paid in 30 days | Buyers |
 |---|---|---|---|
-| AX1 Console | AI | $89,821 | 6,126 |
-| X Pay | Other | $20,633 | 572 |
-| Venice AI | AI | $9,339 | 90 |
-| Clash of Coins Checkout | Other | $9,021 | 1,102 |
-| CheapTokens | AI | $2,392 | 44 |
-| BlockRun | AI | $1,977 | 449 |
-| Bitrefill | Finance | $1,617 | 74 |
-| StableEnrich | Data | $1,199 | 237 |
+| AX1 Console | AI | $83,313 | 5,927 |
+| X Pay | Other | $20,642 | 563 |
+| Venice AI | AI | $9,492 | 92 |
+| Clash of Coins Checkout | Other | $8,923 | 1,103 |
+| CheapTokens | AI | $2,522 | 44 |
+| BlockRun | AI | $1,910 | 449 |
+| Bitrefill | Finance | $1,807 | 74 |
+| StableEnrich | Data | $1,197 | 239 |
 
 The pattern as of October 2026: the sellers that earn control something scarce that agents need, like AI models, computing power, web data or payments. Simple utilities that anyone can copy mostly earn pennies.
 
@@ -44,7 +44,7 @@ The pattern as of October 2026: the sellers that earn control something scarce t
 
 | Date | Sellers listed | Made $20+ | Typical seller | Market without single-buyer sellers |
 |---|---|---|---|---|
-| 2026-12-16 | 1,821 | 92 (5.1%) | $0.10 | $142,829 |
+| 2026-12-16 | 1,835 | 91 (5.0%) | $0.10 | $136,861 |
 | 2026-12-15 | 1,770 | 90 (5.1%) | $0.10 | $142,967 |
 | 2026-12-14 | 1,773 | 89 (5.0%) | $0.10 | $140,667 |
 | 2026-12-13 | 1,776 | 92 (5.2%) | $0.10 | $141,332 |
